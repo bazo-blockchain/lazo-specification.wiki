@@ -1,0 +1,8 @@
+- Project Setup & Grob Analyse: 1w
+- 3-4 Sprachen genauer anaylsieren: 
+- Language Characteristics:
+- Language Specification
+- EBNF
+- EBNF Check
+- Checker Rules
+- Summary 
