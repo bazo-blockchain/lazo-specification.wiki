@@ -2,7 +2,7 @@
 ## Liste der bereits existierenden Smart Contract Programmiersprachen:
 
 We selected the languages according to the following criteria.
-* Popular language
+* Popular language (Recommendations, GitHub stars)
 * Good documentation
 
 ### Bitcoin
@@ -11,9 +11,9 @@ We selected the languages according to the following criteria.
 
 ### Ethereum
 
-* [Solidity](https://solidity.readthedocs.io/en/develop/)
-* [Vyper](https://github.com/ethereum/vyper)
-* [Bamboo](https://github.com/pirapira/bamboo) - Bamboo makes state transition explicit and avoids reentrance problems by default. 
+* [Solidity](https://solidity.readthedocs.io/en/develop/) - 5982 Stars / 504 Watchers / 1594 Forks
+* [Vyper](https://github.com/ethereum/vyper) - 2007 Stars / 165 Watchers / 207 Forks
+* [Bamboo](https://github.com/pirapira/bamboo) - 280 Stars / 35 Watchers / 35 Forks
 
 ### Other Blockchain
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
