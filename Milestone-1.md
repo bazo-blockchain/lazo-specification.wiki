@@ -9,8 +9,7 @@
 
 * [Solidity](https://solidity.readthedocs.io/en/develop/)
 * [Vyper](https://github.com/ethereum/vyper)
-* [Bamboo] (https://github.com/pirapira/bamboo)
-* [
+* [Bamboo](https://github.com/pirapira/bamboo) - Bamboo makes state transition explicit and avoids reentrance problems by default. 
 
 ### Other Blockchain
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
