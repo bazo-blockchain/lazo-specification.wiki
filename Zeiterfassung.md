@@ -1,5 +1,3 @@
-## Zeiterfassung
-
 Siehe https://pro.trackingtime.co für genaue Zeitaufwand pro Tasks.
 
 **Remo**
