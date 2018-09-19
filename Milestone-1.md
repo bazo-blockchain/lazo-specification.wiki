@@ -1,6 +1,10 @@
 # Analyse
 ## Liste der bereits existierenden Smart Contract Programmiersprachen:
 
+We selected the languages according to the following criteria.
+* Popular language
+* Good documentation
+
 ### Bitcoin
 
 * [Ivy](https://github.com/ivy-lang/ivy-bitcoin)
