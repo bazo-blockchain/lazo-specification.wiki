@@ -16,5 +16,6 @@ We selected the languages according to the following criteria.
 * [Bamboo](https://github.com/pirapira/bamboo) - 280 Stars / 35 Watchers / 35 Forks
 
 ### Other Blockchain
+* [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla)
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
 
