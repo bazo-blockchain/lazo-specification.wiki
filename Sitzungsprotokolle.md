@@ -43,4 +43,4 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * [ ] Bewertungskriterien
 * [ ] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
 * [ ] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
-* [ ] Persönliche Berichte: Jede Woche oder am Schluss der Präsentation?
+* [ ] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
