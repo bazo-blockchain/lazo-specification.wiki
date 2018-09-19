@@ -2,7 +2,7 @@
 ## Liste der bereits existierenden Smart Contract Programmiersprachen:
 
 We selected the languages according to the following criteria.
-* Wide-spread popular language (recommendations)
+* Wide-spread popular language (recommendations, blogs)
 * Good documentation
 * Popularity in GitHub (stars, watchers)
 
