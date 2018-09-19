@@ -41,5 +41,5 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Fragen
 * [ ] Bewertungskriterien
-
+* [ ] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
 
