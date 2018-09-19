@@ -2,12 +2,13 @@
 ### 03.09.2018 - 15:00 - 15:30 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
-**Inhalt**:
-* Vorgehen Studienarbeit
+Bei dieser Sitzung ging es um das Projekt-Kickoff. Die Ausgangslage wurde durch Thomas spezifiziert, offene Fragen geklärt und der ungefähre Ablauf während der SA erklärt. Ein wöchentlicher Sitzungstermin wurde festgelegt.
 
-**Entscheidungen / Weiteres Vorgehen**:
-* Sitzung: Jeden Mittwoch am 10:15
-* Kurzer Überblick über die aktuelle Smart Contract Sprachen verschaffen
+#### Entscheidungen / Weiteres Vorgehen:
+* Der genaue Projektumfang ist noch zu spezifizieren. Die Studierenden dürfen selbst auch einen Vorschlag für den Umfang machen. Der Dozent beurteilt dann, ob dies realistisch und umsetzbar ist und setzt dann in der nächsten Sitzung den Scope und hält diesen ebenfalls schriftlich fest.
+* Es findet ab dem 19.09.2018 wöchentlich eine Sitzung um 10:15 statt um den aktuellen Stand abzufragen, das weitere Vorgehen zu klären und offene Fragen zu beantworten
+* Die Studierenden verschaffen sich einen kurzen Überblick über die existierenden Programmiersprachen
+* Die Studierenden machen einen Vorschlag für den Projektumfang
 
 ***
 ## 1 - Besprechung Projektumfang, Nächste Schritte und Fragen
