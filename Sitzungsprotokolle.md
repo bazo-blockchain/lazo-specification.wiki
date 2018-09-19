@@ -25,14 +25,14 @@ Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wis
 * Error Handling
 
 #### Vorgehen allgemein:
-1.) Um diese Studienarbeit umzusetzen, werden wir verschiedene existierende Smart Contract Programmiersprachen grob analysieren, kategorisieren und uns auf einige wenige (3-5 unterschiedliche Sprachen) einigen, welche wir dann genauer analysieren. Das dabei aufgebaute Wissen dient dann als Grundlage für die zu entwickelnde Spezifikation und die dafür getroffenen Entscheidungen.
-2.) Da wir uns wöchentlich zu Sitzungen treffen, verlangt Thomas keine Zeiterfassung, der Fortschritt wird über die Sitzungen kontrolliert.
-3.) Thomas wird uns noch ein Template für die Studienarbeit zukommen lassen, damit wir das Dokument in einer von ihm gewünschten Form aufbereiten können.
-4.) Es soll schlussendlich auch ein Github Repo mit einem README.md entstehen, welches die Arbeit beschreibt und wiederspiegelt, auch wenn wahrscheinlich kein Code produziert wird.
+1. Um diese Studienarbeit umzusetzen, werden wir verschiedene existierende Smart Contract Programmiersprachen grob analysieren, kategorisieren und uns auf einige wenige (3-5 unterschiedliche Sprachen) einigen, welche wir dann genauer analysieren. Das dabei aufgebaute Wissen dient dann als Grundlage für die zu entwickelnde Spezifikation und die dafür getroffenen Entscheidungen.
+2. Da wir uns wöchentlich zu Sitzungen treffen, verlangt Thomas keine Zeiterfassung, der Fortschritt wird über die Sitzungen kontrolliert.
+3. Thomas wird uns noch ein Template für die Studienarbeit zukommen lassen, damit wir das Dokument in einer von ihm gewünschten Form aufbereiten können.
+4. Es soll schlussendlich auch ein Github Repo mit einem README.md entstehen, welches die Arbeit beschreibt und wiederspiegelt, auch wenn wahrscheinlich kein Code produziert wird.
 
 #### Ziele bis zur nächsten Sitzung:
-1.) Setup der Projektmanagementumgebung (Github, erste Issues erfassen, Dokumente vorbereiten, Sitzungsprotokolle schreiben
-2.) Verschiedene Programmiersprachen grob analysieren und kategorisieren, sodass wir uns bei der nächsten Sitzung auf die genauer zu analysierenden Sprachen einigen können.
+1. Setup der Projektmanagementumgebung (Github, erste Issues erfassen, Dokumente vorbereiten, Sitzungsprotokolle schreiben
+2. Verschiedene Programmiersprachen grob analysieren und kategorisieren, sodass wir uns bei der nächsten Sitzung auf die genauer zu analysierenden Sprachen einigen können.
 
 
 
