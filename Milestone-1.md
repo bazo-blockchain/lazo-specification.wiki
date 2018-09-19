@@ -1,2 +1,17 @@
 # Analyse
 ## Liste der bereits existierenden Smart Contract Programmiersprachen:
+
+### Bitcoin
+
+* [Ivy](https://github.com/ivy-lang/ivy-bitcoin)
+
+### Ethereum
+
+* [Solidity](https://solidity.readthedocs.io/en/develop/)
+* [Vyper](https://github.com/ethereum/vyper)
+* [Bamboo] (https://github.com/pirapira/bamboo)
+* [
+
+### Other Blockchain
+* [Michelson (Tezos)](https://www.michelson-lang.com/)
+
