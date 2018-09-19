@@ -2,8 +2,9 @@
 ## Liste der bereits existierenden Smart Contract Programmiersprachen:
 
 We selected the languages according to the following criteria.
-* Popular language (Recommendations, GitHub stars)
+* Wide-spread popular language (recommendations)
 * Good documentation
+* Popularity in GitHub (stars, watchers)
 
 ### Bitcoin
 
@@ -16,6 +17,8 @@ We selected the languages according to the following criteria.
 * [Bamboo](https://github.com/pirapira/bamboo) - 280 Stars / 35 Watchers / 35 Forks
 
 ### Other Blockchain
-* [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla)
+* [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla) - 58 Stars / 18 Watchers / 5 Forks
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
+* [Liquidity (Tezos)](http://www.liquidity-lang.org/) - 89 Stars / 19 Watchers / 16 Forks
+
 
