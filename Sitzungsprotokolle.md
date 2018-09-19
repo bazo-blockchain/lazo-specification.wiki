@@ -6,7 +6,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Vorgehen Studienarbeit
 
 **Entscheidungen / Weiteres Vorgehen**:
-* Sitzung: Jede Mittwoch am 10:15
+* Sitzung: Jeden Mittwoch am 10:15
 * Kurzer Überblick über die aktuelle Smart Contract Sprachen verschaffen
 
 ***
