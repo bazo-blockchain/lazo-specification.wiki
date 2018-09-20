@@ -22,6 +22,7 @@ We selected the languages according to the following criteria.
 * [Babbage](https://medium.com/@chriseth/babbage-a-mechanical-smart-contract-language-5c8329ec5a0e)
 * [Lolisa](https://arxiv.org/abs/1803.09885)
 * [Serpent](https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm)
+* [eWASM](https://github.com/ewasm)
 
 ### Eternity
 
