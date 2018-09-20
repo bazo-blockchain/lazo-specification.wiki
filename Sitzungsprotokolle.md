@@ -44,3 +44,4 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * [ ] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
 * [ ] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
 * [ ] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
+* [ ] Wir benötigen noch die Anforderungen an die Sprache. Soll sie Turing Complete sein oder nicht?
