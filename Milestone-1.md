@@ -21,6 +21,10 @@ We selected the languages according to the following criteria.
 * [Babbage](https://medium.com/@chriseth/babbage-a-mechanical-smart-contract-language-5c8329ec5a0e)
 * [Lolisa](https://arxiv.org/abs/1803.09885)
 
+### Eternity
+
+*[Sophia](https://github.com/aeternity/protocol/blob/master/contracts/sophia.md)
+
 ### Other Blockchain
 * [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla) - 58 Stars / 18 Watchers / 5 Forks
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
