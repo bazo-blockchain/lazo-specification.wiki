@@ -24,6 +24,8 @@ We selected the languages according to the following criteria.
 * [Lolisa](https://arxiv.org/abs/1803.09885)
 * [Serpent](https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm)
 * [eWASM](https://github.com/ewasm)
+* Mutan (deprecated)
+* LLL (supports core but hardly used)
 
 ### Eternity
 
