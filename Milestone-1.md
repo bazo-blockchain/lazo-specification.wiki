@@ -9,6 +9,7 @@ We selected the languages according to the following criteria.
 ### Bitcoin
 
 * [Ivy](https://github.com/ivy-lang/ivy-bitcoin) - 255 Stars / 24 Watchers / 24 Forks
+* [Simplicity](https://blockstream.com/simplicity.pdf)
 
 ### Ethereum
 
