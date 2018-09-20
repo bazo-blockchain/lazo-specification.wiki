@@ -16,10 +16,20 @@ We selected the languages according to the following criteria.
 * [Vyper](https://github.com/ethereum/vyper) - 2007 Stars / 165 Watchers / 207 Forks
 * [Bamboo](https://github.com/pirapira/bamboo) - 280 Stars / 35 Watchers / 35 Forks
 * [Flint](https://github.com/flintlang/flint) - 170 Stars
+* [Idris](https://www.idris-lang.org)
+* [L4](https://ethereumfoundation.org/devcon2/?session=designs-for-the-l4-contract-programming-language-based-on-deontic-modal-logic)
+* [Babbage](https://medium.com/@chriseth/babbage-a-mechanical-smart-contract-language-5c8329ec5a0e)
+* [Lolisa](https://arxiv.org/abs/1803.09885)
 
 ### Other Blockchain
 * [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla) - 58 Stars / 18 Watchers / 5 Forks
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
 * [Liquidity (Tezos)](http://www.liquidity-lang.org/) - 89 Stars / 19 Watchers / 16 Forks
 * [Pact (Kadena)](https://github.com/kadena-io/pact) - 215 Stars / 22 Watchers / 24 Forks
+* [Plutus](https://github.com/input-output-hk/plutus-prototype)
+* [Marlowe](https://twitter.com/IOHK_Charles/status/963837766957137921)
+* [Waves contract language](https://github.com/wavesplatform/Waves/wiki/Waves-Contracts-Language-Description)
+* [RIDE](https://wavesplatform.com/files/docs/white_paper_waves_smart_contracts.pdf)
 
+Quellen:
+* https://github.com/s-tikhomirov/smart-contract-languages
