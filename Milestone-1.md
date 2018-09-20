@@ -20,10 +20,12 @@ We selected the languages according to the following criteria.
 * [L4](https://ethereumfoundation.org/devcon2/?session=designs-for-the-l4-contract-programming-language-based-on-deontic-modal-logic)
 * [Babbage](https://medium.com/@chriseth/babbage-a-mechanical-smart-contract-language-5c8329ec5a0e)
 * [Lolisa](https://arxiv.org/abs/1803.09885)
+* [Serpent](https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm)
 
 ### Eternity
 
 *[Sophia](https://github.com/aeternity/protocol/blob/master/contracts/sophia.md)
+*[Varna](https://cryptovarna.com)
 
 ### Other Blockchain
 * [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla) - 58 Stars / 18 Watchers / 5 Forks
@@ -34,6 +36,10 @@ We selected the languages according to the following criteria.
 * [Marlowe](https://twitter.com/IOHK_Charles/status/963837766957137921)
 * [Waves contract language](https://github.com/wavesplatform/Waves/wiki/Waves-Contracts-Language-Description)
 * [RIDE](https://wavesplatform.com/files/docs/white_paper_waves_smart_contracts.pdf)
+* [F*](https://www.fstar-lang.org)
+* [Rholang](https://github.com/rchain/Rholang)
+
+Manche Blockchains nutzen auch normale Programmiersprachen: C, C++, C#, JS, Java, Kotlin, Rust, GoLang usw.
 
 Quellen:
 * https://github.com/s-tikhomirov/smart-contract-languages
