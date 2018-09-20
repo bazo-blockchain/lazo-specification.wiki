@@ -26,8 +26,8 @@ We selected the languages according to the following criteria.
 
 ### Eternity
 
-*[Sophia](https://github.com/aeternity/protocol/blob/master/contracts/sophia.md)
-*[Varna](https://cryptovarna.com)
+* [Sophia](https://github.com/aeternity/protocol/blob/master/contracts/sophia.md)
+* [Varna](https://cryptovarna.com)
 
 ### Other Blockchain
 * [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla) - 58 Stars / 18 Watchers / 5 Forks
