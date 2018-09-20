@@ -43,6 +43,7 @@ We selected the languages according to the following criteria.
 * [RIDE](https://wavesplatform.com/files/docs/white_paper_waves_smart_contracts.pdf)
 * [F*](https://www.fstar-lang.org)
 * [Rholang](https://github.com/rchain/Rholang)
+* [Lisk](https://lisk.io)
 
 Manche Blockchains nutzen auch normale Programmiersprachen: C, C++, C#, JS, Java, Kotlin, Rust, GoLang usw.
 
