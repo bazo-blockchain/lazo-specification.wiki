@@ -47,3 +47,4 @@ Quellen:
 * https://github.com/s-tikhomirov/smart-contract-languages
 * https://hackernoon.com/contractpedia-an-encyclopedia-of-40-smart-contract-platforms-4867f66da1e5
 * https://blog.comae.io/smart-contract-languages-development-to-follow-992e30774b39
+* https://hackernoon.com/comparison-of-smart-contract-platforms-2796e34673b7
