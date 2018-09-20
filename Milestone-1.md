@@ -33,3 +33,4 @@ We selected the languages according to the following criteria.
 
 Quellen:
 * https://github.com/s-tikhomirov/smart-contract-languages
+* https://hackernoon.com/contractpedia-an-encyclopedia-of-40-smart-contract-platforms-4867f66da1e5
