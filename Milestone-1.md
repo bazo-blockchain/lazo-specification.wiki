@@ -10,7 +10,6 @@ We selected the languages according to the following criteria.
 
 * [Ivy](https://github.com/ivy-lang/ivy-bitcoin) - 255 Stars / 24 Watchers / 24 Forks
   * https://docs.ivy-lang.org/bitcoin/
-  * https://github.com/ivy-lang/ivy-bitcoin
   * Discussion Channel for any question regards to Ivy: https://discordapp.com/channels/396801556147732490/396801738813997056
 * [Simplicity](https://blockstream.com/simplicity.pdf)
 * [Balzac](https://blockchain.unica.it/balzac/docs/)
@@ -19,6 +18,7 @@ We selected the languages according to the following criteria.
 
 * [Solidity](https://solidity.readthedocs.io/en/develop/) - 5982 Stars / 504 Watchers / 1594 Forks
 * [Vyper](https://github.com/ethereum/vyper) - 2007 Stars / 165 Watchers / 207 Forks
+  * https://vyper.readthedocs.io/en/latest/installing-vyper.html
 * [Bamboo](https://github.com/pirapira/bamboo) - 280 Stars / 35 Watchers / 35 Forks
 * [Flint](https://github.com/flintlang/flint) - 170 Stars
 * [Idris](https://www.idris-lang.org)
