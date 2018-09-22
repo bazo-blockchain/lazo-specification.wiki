@@ -24,6 +24,7 @@ We selected the languages according to the following criteria.
   * https://docs.flintlang.org/
   * https://www.imperial.ac.uk/media/imperial-college/faculty-of-engineering/computing/public/ug-prizes-201718/Franklin-Schrans-A-new-programming-language-for-safer-smart-contracts.pdf
 * [Idris](https://www.idris-lang.org)
+  * https://publications.lib.chalmers.se/records/fulltext/234939/234939.pdf
 * [L4](https://ethereumfoundation.org/devcon2/?session=designs-for-the-l4-contract-programming-language-based-on-deontic-modal-logic)
 * [Babbage](https://medium.com/@chriseth/babbage-a-mechanical-smart-contract-language-5c8329ec5a0e)
 * [Lolisa](https://arxiv.org/abs/1803.09885)
