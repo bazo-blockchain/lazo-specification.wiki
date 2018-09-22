@@ -53,3 +53,4 @@ Quellen:
 * https://blog.comae.io/smart-contract-languages-development-to-follow-992e30774b39
 * https://hackernoon.com/comparison-of-smart-contract-platforms-2796e34673b7
 * https://github.com/Overtorment/awesome-smart-contracts
+* https://github.com/topics/smartcontracts
