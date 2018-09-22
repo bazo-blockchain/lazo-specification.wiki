@@ -21,6 +21,7 @@ We selected the languages according to the following criteria.
   * https://vyper.readthedocs.io/en/latest/installing-vyper.html
 * [Bamboo](https://github.com/pirapira/bamboo) - 280 Stars / 35 Watchers / 35 Forks
 * [Flint](https://github.com/flintlang/flint) - 170 Stars
+  * https://docs.flintlang.org/
 * [Idris](https://www.idris-lang.org)
 * [L4](https://ethereumfoundation.org/devcon2/?session=designs-for-the-l4-contract-programming-language-based-on-deontic-modal-logic)
 * [Babbage](https://medium.com/@chriseth/babbage-a-mechanical-smart-contract-language-5c8329ec5a0e)
