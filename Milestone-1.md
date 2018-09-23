@@ -46,6 +46,7 @@ We selected the languages according to the following criteria.
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
 * [Liquidity (Tezos)](http://www.liquidity-lang.org/doc/tutorial/tutorial.html) - 89 Stars / 19 Watchers / 16 Forks
 * [Pact (Kadena)](https://github.com/kadena-io/pact) - 215 Stars / 22 Watchers / 24 Forks
+  * https://github.com/kadena-io/pact
 * [Plutus](https://github.com/input-output-hk/plutus-prototype)
 * [Marlowe](https://twitter.com/IOHK_Charles/status/963837766957137921)
 * [Waves contract language](https://github.com/wavesplatform/Waves/wiki/Waves-Contracts-Language-Description)
