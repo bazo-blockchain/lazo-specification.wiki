@@ -41,6 +41,8 @@ We selected the languages according to the following criteria.
 
 ### Other Blockchain
 * [Scilla (Zilliqa)](https://github.com/Zilliqa/scilla) - 58 Stars / 18 Watchers / 5 Forks
+  * https://scilla-lang.org/
+  * https://arxiv.org/pdf/1801.00687.pdf
 * [Michelson (Tezos)](https://www.michelson-lang.com/)
 * [Liquidity (Tezos)](http://www.liquidity-lang.org/) - 89 Stars / 19 Watchers / 16 Forks
 * [Pact (Kadena)](https://github.com/kadena-io/pact) - 215 Stars / 22 Watchers / 24 Forks
