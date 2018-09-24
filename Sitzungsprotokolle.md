@@ -46,3 +46,4 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * [ ] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
 * [ ] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
 * [ ] Wir benötigen noch die Anforderungen an die Sprache. Soll sie z.B. Turing Complete sein oder nicht?
+* [ ] In den Anforderungen steht Implementation - Vielleicht müsste man das noch etwas genauer spezifizieren. Ansonsten ist es etwas missverständlich 
