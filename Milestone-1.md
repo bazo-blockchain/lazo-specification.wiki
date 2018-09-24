@@ -66,3 +66,6 @@ Quellen:
 
 # Vorschlag
 * Solidity - Grund: Meistverbreitetste Sprache, sehr viele hochwertige Quellen
+
+# Hilfreiche Links
+* https://en.wikipedia.org/wiki/Programming_paradigm
