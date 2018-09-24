@@ -41,6 +41,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Fragen
 * [ ] Bewertungskriterien
+* [ ] Kleine Einführung in Bazo
 * [ ] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
 * [ ] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
 * [ ] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
