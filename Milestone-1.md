@@ -49,7 +49,6 @@ We selected the languages according to the following criteria.
   * https://github.com/kadena-io/pact
 * [Plutus](https://github.com/input-output-hk/plutus-prototype)
 * [Marlowe](https://twitter.com/IOHK_Charles/status/963837766957137921)
-* [Waves contract language](https://github.com/wavesplatform/Waves/wiki/Waves-Contracts-Language-Description)
 * [RIDE](https://wavesplatform.com/files/docs/white_paper_waves_smart_contracts.pdf)
 * [F*](https://www.fstar-lang.org)
 * [Rholang](https://github.com/rchain/Rholang)
