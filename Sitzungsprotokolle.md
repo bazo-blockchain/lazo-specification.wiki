@@ -39,6 +39,13 @@ Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wis
 ### 25.09.2018 - 10:15 - 11:00 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
+#### Agenda
+* Projektplan kurz vorstellen
+* Resultat der Grobanalyse besprechen
+* Fragen abklären
+* Zeitmanagment
+* Nächste Schritte
+
 #### Fragen
 * [ ] Bewertungskriterien
 * [ ] Kleine Einführung in Bazo
