@@ -64,8 +64,5 @@ Quellen:
 * https://hackernoon.com/comparison-of-smart-contract-platforms-2796e34673b7
 * https://github.com/Overtorment/awesome-smart-contracts
 
-# Vorschlag
-* Solidity - Grund: Meistverbreitetste Sprache, sehr viele hochwertige Quellen
-
 # Hilfreiche Links
 * https://en.wikipedia.org/wiki/Programming_paradigm
