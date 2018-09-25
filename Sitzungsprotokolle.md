@@ -1,4 +1,5 @@
-## 0 - Kickoff Meeting
+0 - Kickoff Meeting
+-------------------
 ### 03.09.2018 - 15:00 - 15:30 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
@@ -11,7 +12,9 @@ Bei dieser Sitzung ging es um das Projekt-Kickoff. Die Ausgangslage wurde durch 
 * Die Studierenden machen einen Vorschlag für den Projektumfang
 
 ***
-## 1 - Besprechung Projektumfang, Nächste Schritte und Fragen
+
+1 - Besprechung Projektumfang, Nächste Schritte und Fragen
+-------------------
 ### 19.09.2018 - 10:15 - 11:00
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
@@ -35,7 +38,10 @@ Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wis
 1. Setup der Projektmanagementumgebung (Github, erste Issues erfassen, Dokumente vorbereiten, Sitzungsprotokolle schreiben
 2. Verschiedene Programmiersprachen grob analysieren und kategorisieren, sodass wir uns bei der nächsten Sitzung auf die genauer zu analysierenden Sprachen einigen können.
 
-## 2 - TBD
+***
+
+2 - Projektplan & Grobanalyse
+-----------------------------
 ### 25.09.2018 - 10:15 - 11:00 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
