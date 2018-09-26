@@ -68,6 +68,6 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 #### Entscheidungen und weiteres Vorgehen
 * Thomas wird die Anforderungen genauer spezifizieren und Bewertungskriterien zustellen.
 * Thomas Zugriff auf GitHub geben und andere Dokumente (Projektplan, Risikomangement, Vergleich der Sprachen) als PDF schicken.
-* Die Sprachen Solidity, Vyper und Scilla genauer analysieren
+* Die Sprachen Solidity, Vyper und Scilla genauer analysieren wobei Solidity vermutlich als Grundlage dienen wird und anhand der Analyse der anderen Sprachen verbessert werden soll.
 * Am Ende der Analyse Beispiele für die neue Sprache erstellen.
 * Name für die Sprache?
