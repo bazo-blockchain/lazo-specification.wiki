@@ -65,11 +65,9 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * [x] Dokumente vor oder nach der Sitzung für den Feedback schicken?
   * Nachher als PDF schicken
 
-#### Entscheidungen
+#### Entscheidungen und weiteres Vorgehen
 * Thomas wird die Anforderungen genauer spezifizieren und Bewertungskriterien zustellen.
 * Thomas Zugriff auf GitHub geben und andere Dokumente (Projektplan, Risikomangement, Vergleich der Sprachen) als PDF schicken.
-
-#### Nächste Schritte
 * Die Sprachen Solidity, Vyper und Scilla genauer analysieren
 * Am Ende der Analyse Beispiele für die neue Sprache erstellen.
 * Name für die Sprache?
