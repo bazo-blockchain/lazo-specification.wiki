@@ -46,7 +46,7 @@ Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wis
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
-* Projektplan kurz vorstellen
+* Projektplan (inkl. Risikoanalyse) kurz vorstellen
 * Resultat der Grobanalyse besprechen
 * Fragen abklären
 * Zeitmanagment
@@ -60,3 +60,4 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * [ ] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
 * [ ] Wir benötigen noch die Anforderungen an die Sprache. Soll sie z.B. Turing Complete sein oder nicht?
 * [ ] In den Anforderungen steht Implementation - Vielleicht müsste man das noch etwas genauer spezifizieren. Ansonsten ist es etwas missverständlich 
+* [ ] Dokumente vor oder nach der Sitzung für den Feedback schicken?
