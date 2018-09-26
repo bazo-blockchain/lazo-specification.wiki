@@ -53,11 +53,23 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Nächste Schritte
 
 #### Fragen
-* [ ] Bewertungskriterien
-* [ ] Kleine Einführung in Bazo
+* [x] Bewertungskriterien
+* [x] Kleine Einführung in Bazo
 * [x] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
-* [ ] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
-* [ ] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
-* [ ] Wir benötigen noch die Anforderungen an die Sprache. Soll sie z.B. Turing Complete sein oder nicht?
-* [ ] In den Anforderungen steht Implementation - Vielleicht müsste man das noch etwas genauer spezifizieren. Ansonsten ist es etwas missverständlich 
-* [ ] Dokumente vor oder nach der Sitzung für den Feedback schicken?
+* [x] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
+* [x] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
+  * Am Schluss erstellen. 
+  * In der Präsentation ein Slide machen mit "Lesson learned" (Was war gut und was nicht?)
+* [x] Wir benötigen noch die Anforderungen an die Sprache. Soll sie z.B. Turing Complete sein oder nicht?
+* [x] In den Anforderungen steht Implementation - Vielleicht müsste man das noch etwas genauer spezifizieren. Ansonsten ist es etwas missverständlich 
+* [x] Dokumente vor oder nach der Sitzung für den Feedback schicken?
+  * Nachher als PDF schicken
+
+#### Entscheidungen
+* Thomas wird die Anforderungen genauer spezifizieren und Bewertungskriterien zustellen.
+* Thomas Zugriff auf GitHub geben und andere Dokumente (Projektplan, Risikomangement, Vergleich der Sprachen) als PDF schicken.
+
+#### Nächste Schritte
+* Die Sprachen Solidity, Vyper und Scilla genauer analysieren
+* Am Ende der Analyse Beispiele für die neue Sprache erstellen.
+* Name für die Sprache?
