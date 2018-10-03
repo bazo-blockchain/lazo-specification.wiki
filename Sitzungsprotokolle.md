@@ -115,3 +115,5 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Vererbung wird entfernt Alternative: Composition
 * Getter Funktionen sollen nicht von Compiler generiert werden, lieber contract.variable
 * Inline Assembly ist Legacy und soll nicht supported werden
+* Keine Boundary Checks beim einfügen bei arrays, das geht immer. Nur bei access prüfen.
+* Kein Operator Overloading
