@@ -96,6 +96,7 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 #### Entscheidungen und weiteres Vorgehen
 * AccountAbstraction könnte noch ein interessantes Konzept sein - schauen wir uns mal an und überlegen ob und wie wir dies umsetzen könnten.
 * Die existierende Sprache basiert auf Solidity, sobald wir von Solidity abweichen, werden diese Entscheidungen mit Begründung festgehalten.
+* 
 
 **Design Entscheidungen für die Sprache basierend auf dem Vorschlag:**
 * Lambda Support - Lambda sind handlich und Solidity unterstützt dies in Zukunft ebenfalls
@@ -107,7 +108,7 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * BigInt verwenden
 * Keine unbenutzten Function Parameters
 * Kein Overloading, da wir wie in Python default params unterstützen
-* Storage und Memory keywords genauer analysieren, eventuell können wir sie weglassen wenn die VM das ganze bereits gas-effizient handelt.
+* Storage und Memory keywords genauer analysieren, eventuell können wir sie weglassen wenn die VM das ganze bereits gas-effizient handelt. ZB. Am Ende vom Contract persistieren.
 * Mappings sollen iterierbar sein
 * Block Scoping statt Function Scope
 * Negative Array Index implementieren
