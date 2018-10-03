@@ -86,9 +86,16 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Weiteres Vorgehen festlegen
 
 #### Fragen
-* ABI - Was für Anwendungsfälle gibt es für ABI.encode()?
-* Libraries - Werden Libraries in der Praxis oft eingesetzt? Wenn es selten gebraucht wird macht es vielleicht keinen Sinn.
-* Muss man im Compiler die Gas Costs beachten?
-* Wird Rekursion in der Sprache gewünscht? Prinzipiell kann alles mit Loops gemacht werden und Rekursion macht die Sprache unleserlicher/komplexer (muss irgendwann Enden)
+* ABI - Was für Anwendungsfälle gibt es für ABI.encode()? Kann in Application gemacht werden, Smart Contracts brauchen das eigentlich nie - weglassen.
+* Libraries - Werden Libraries in der Praxis oft eingesetzt? Wenn es selten gebraucht wird macht es vielleicht keinen Sinn. - Libraries werden zu selten gebraucht. Support vorerst weglassen.
+* Muss man im Compiler die Gas Costs beachten? - Nein.
+* Wird Rekursion in der Sprache gewünscht? Prinzipiell kann alles mit Loops gemacht werden und Rekursion macht die Sprache unleserlicher/komplexer (muss irgendwann Enden) - Rekursion wird nicht explizit gewünscht.
+* Use Case für Fallback Function? - Geld auf Contract überweisen (Contract aufladen), ist einfach und bequem.
 
 #### Entscheidungen und weiteres Vorgehen
+* AccountAbstraction könnte noch ein interessantes Konzept sein - schauen wir uns mal an und überlegen ob und wie wir dies umsetzen könnten.
+* Die existierende Sprache basiert auf Solidity, sobald wir von Solidity abweichen, werden diese Entscheidungen mit Begründung festgehalten.
+
+**Design Entscheidungen für die Sprache basierend auf dem Vorschlag:**
+* Lambda Support - Lambda sind handlich und Solidity unterstützt dies in Zukunft ebenfalls
+* Es gibt Fallback Functions. Wenn diese nicht definiert wird, dann wird reverted. Wenn die Fallback Function definiert ist, wird dies verwendet (wie Solidity). Benutzer sollen eine Referenz übergeben können, um sich zu identifizieren, so können Sie mehrmals die Fallback Funktion aufrufen ohne dass sie x verschiedene Adressen brauchen wie aktuell bei Solidity.
