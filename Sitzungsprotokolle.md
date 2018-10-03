@@ -122,6 +122,7 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Rekursion weglassen wenn nicht zwingend benötigt
 * Pragmas statt Backward Compatibility
 * Besseres Error Handling -> Catching und Handling von Errors in Contracts ermöglichen
+* Contracts können nicht auf Events hören
 
 4 - MS2: Genaue Analyse
 -------------------------
