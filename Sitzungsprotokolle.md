@@ -122,3 +122,10 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Rekursion weglassen wenn nicht zwingend benötigt
 * Pragmas statt Backward Compatibility
 * Besseres Error Handling -> Catching und Handling von Errors in Contracts ermöglichen
+
+4 - MS2: Genaue Analyse
+-------------------------
+### 10.10.2018 - 10:15 - 11:15 
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+Verifikation von Contracts ist möglich (Proof Contracts will terminate)
