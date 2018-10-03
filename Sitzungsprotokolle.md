@@ -121,3 +121,4 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Libraries weglassen
 * Rekursion weglassen wenn nicht zwingend benötigt
 * Pragmas statt Backward Compatibility
+* Besseres Error Handling -> Catching und Handling von Errors in Contracts ermöglichen
