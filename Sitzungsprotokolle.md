@@ -91,6 +91,7 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Muss man im Compiler die Gas Costs beachten? - Nein.
 * Wird Rekursion in der Sprache gewünscht? Prinzipiell kann alles mit Loops gemacht werden und Rekursion macht die Sprache unleserlicher/komplexer (muss irgendwann Enden) - Rekursion wird nicht explizit gewünscht.
 * Use Case für Fallback Function? - Geld auf Contract überweisen (Contract aufladen), ist einfach und bequem.
+* Sind Pragmas gewünscht, oder soll die Sprache Backward Compatible sein in den Majors? - Pragmas sind gut.
 
 #### Entscheidungen und weiteres Vorgehen
 * AccountAbstraction könnte noch ein interessantes Konzept sein - schauen wir uns mal an und überlegen ob und wie wir dies umsetzen könnten.
