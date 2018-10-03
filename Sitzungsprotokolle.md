@@ -100,3 +100,17 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 **Design Entscheidungen für die Sprache basierend auf dem Vorschlag:**
 * Lambda Support - Lambda sind handlich und Solidity unterstützt dies in Zukunft ebenfalls
 * Es gibt Fallback Functions. Wenn diese nicht definiert wird, dann wird reverted. Wenn die Fallback Function definiert ist, wird dies verwendet (wie Solidity). Benutzer sollen eine Referenz übergeben können, um sich zu identifizieren, so können Sie mehrmals die Fallback Funktion aufrufen ohne dass sie x verschiedene Adressen brauchen wie aktuell bei Solidity.
+* Statt den beiden keywords view und pure reicht ein Keyword, da es für den gas price keinen Einfluss hat und wirklich sicherer macht es die Sprache nicht.
+* Payable als Annotation
+* Keine modifiers, dafür aber Annotation für Pre- und Postcondition
+* Units (ausser Zeit units) werden entfernt
+* BigInt verwenden
+* Keine unbenutzten Function Parameters
+* Kein Overloading, da wir wie in Python default params unterstützen
+* Storage und Memory keywords genauer analysieren, eventuell können wir sie weglassen wenn die VM das ganze bereits gas-effizient handelt.
+* Mappings sollen iterierbar sein
+* Block Scoping statt Function Scope
+* Negative Array Index implementieren
+* Vererbung wird entfernt Alternative: Composition
+* Getter Funktionen sollen nicht von Compiler generiert werden, lieber contract.variable
+* Inline Assembly ist Legacy und soll nicht supported werden
