@@ -88,5 +88,6 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 #### Fragen
 * ABI - Was für Anwendungsfälle gibt es für ABI.encode()?
 * Libraries - Werden Libraries in der Praxis oft eingesetzt? Wenn es selten gebraucht wird macht es vielleicht keinen Sinn.
+* Muss man in der Sprache die Gas Costs wirklich beachten.
 
 #### Entscheidungen und weiteres Vorgehen
