@@ -117,3 +117,7 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Inline Assembly ist Legacy und soll nicht supported werden
 * Keine Boundary Checks beim einfügen bei arrays, das geht immer. Nur bei access prüfen.
 * Kein Operator Overloading
+* ABI Functions weglassen
+* Libraries weglassen
+* Rekursion weglassen wenn nicht zwingend benötigt
+* Pragmas statt Backward Compatibility
