@@ -41,7 +41,7 @@ Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wis
 ***
 
 2 - MS1: Projektplan & Grobanalyse
------------------------------
+----------------------------------
 ### 25.09.2018 - 10:15 - 11:00 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
@@ -71,3 +71,8 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Die Sprachen Solidity, Vyper und Scilla genauer analysieren wobei Solidity vermutlich als Grundlage dienen wird und anhand der Analyse der anderen Sprachen verbessert werden soll.
 * Am Ende der Analyse Beispiele für die neue Sprache erstellen.
 * Name für die Sprache?
+
+3 - MS2: Genauer Analyse
+-------------------------
+### 03.10.2018 - 10:15 - 11:00 
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
