@@ -72,7 +72,21 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Am Ende der Analyse Beispiele für die neue Sprache erstellen.
 * Name für die Sprache?
 
-3 - MS2: Genauer Analyse
+3 - MS2: Genaue Analyse
 -------------------------
-### 03.10.2018 - 10:15 - 11:00 
+### 03.10.2018 - 10:15 - 11:15 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone und offene Fragen zu beantworten. Ausserdem haben wir bereits einige Sprachspezifikationen besprochen und festgelegt in welche Richtung wir uns bewegen wollen.
+
+#### Agenda
+* Einführung in den aktuellen Milestone
+* Domainanalyse präsentieren
+* Gefundene Schwachstellen/Unschönheiten der analysierten Sprachen präsentieren und mögliche Verbesserungen vorschlagen
+* Weiteres Vorgehen festlegen
+
+#### Fragen
+* ABI - Was für Anwendungsfälle gibt es für ABI.encode()?
+* Libraries - Werden Libraries in der Praxis oft eingesetzt? Wenn es selten gebraucht wird macht es vielleicht keinen Sinn.
+
+#### Entscheidungen und weiteres Vorgehen
