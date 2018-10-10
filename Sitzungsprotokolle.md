@@ -127,6 +127,16 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 4 - MS2: Genaue Analyse
 -------------------------
 ### 10.10.2018 - 10:15 - 11:15 
-Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, ~~Remo Pfister~~
 
 Verifikation von Contracts ist möglich (Proof Contracts will terminate)
+
+#### Agenda
+* Abschluss Milestone 2
+* Anforderungsanalyse & Domainanalyse präsentieren
+* Contract Examples
+* Änderung von Milestones: MS3 Sprachcharakteristiken **und** Sprachspezifikation
+* Weiteres Vorgehen festlegen
+
+#### Entscheidungen und weiteres Vorgehen
+* TODO
