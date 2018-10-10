@@ -139,4 +139,11 @@ Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 * Weiteres Vorgehen festlegen
 
 #### Entscheidungen und weiteres Vorgehen
-* TODO
+* For-each loop für Arrays und Maps (z.B. `foreach(int i: array)`)
+* Continuation vereinfachen --> keine Zusätzliche `continuation` keyword notwendig. Mit Checker überprüfen, dass es nach send Statement keine Assignment-Statements vorkommen. Mehrere Send-Statements nacheinander sind aber möglich.
+* Hashing(keccak256) und Signatur Funktionen sind gewünscht.
+* Unterschiedliche Int-Typen (intXX, uintXX) sind nicht notwendig. Ein Integer-Typ (Int/BigInt) reicht.
+* 
+
+#### Durchdachte Features, jedoch verworfen?
+* Option(Some/None siehe Scilla) oder Null oder Optional(Java): Ein contract ruft eine Funktion von einer anderen Contract. Was ist wenn diese Funktion wegen zu wenig Balance die Operationen nicht ausführen konnte? Was gibt er zurück?
