@@ -145,4 +145,4 @@ Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 * Unterschiedliche Int-Typen (int32, int64 etc.) sind nicht notwendig. Ein Integer-Typ (Int/BigInt) reicht.
 
 #### Durchdachte Features, jedoch verworfen.
-* Option(Some/None in Scilla), Optional(Java), Nullable(int? in C#): Ein contract ruft eine Funktion von einer anderen Contract. Was ist wenn diese Funktion aus irgeneinem Grund (e.g. zu wenig Balance) die Operation nicht ausführen konnte? Was gibt er zurück?
+* Option(Some/None in Scilla), Optional(Java), Nullable(int? in C#): Ein contract ruft eine andere Funktion, welche ein return Typ hat. Was ist wenn diese Funktion aus irgeneinem Grund (e.g. zu wenig Balance) keine sinnvolle Return-Value zurückgeben kann? Was gibt er zurück? --> Aktuell simple halten (z.B. Exception)
