@@ -143,6 +143,7 @@ Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 * Continuation vereinfachen --> keine Zusätzliche `continuation` keyword notwendig. Mit Checker überprüfen, dass es nach send Statement keine Assignment-Statements vorkommen. Mehrere Send-Statements nacheinander sind aber möglich.
 * Hashing(keccak256) und Signatur Funktionen sind gewünscht.
 * Unterschiedliche Int-Typen (int32, int64 etc.) sind nicht notwendig. Ein Integer-Typ (Int/BigInt) reicht.
+* Version: Keyword muss nicht "pragma" heissen, lieber "version".
 
 #### Durchdachte Features, jedoch verworfen.
 * Option(Some/None in Scilla), Optional(Java), Nullable(int? in C#): Ein contract ruft eine andere Funktion, welche ein return Typ hat. Was ist wenn diese Funktion aus irgeneinem Grund (e.g. zu wenig Balance) keine sinnvolle Return-Value zurückgeben kann? Was gibt er zurück? --> Aktuell simple halten (z.B. Exception)
