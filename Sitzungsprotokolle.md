@@ -145,5 +145,5 @@ Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 * Unterschiedliche Int-Typen (intXX, uintXX) sind nicht notwendig. Ein Integer-Typ (Int/BigInt) reicht.
 * 
 
-#### Durchdachte Features, jedoch verworfen?
+#### Durchdachte Features, jedoch verworfen.
 * Option(Some/None siehe Scilla) oder Null oder Optional(Java): Ein contract ruft eine Funktion von einer anderen Contract. Was ist wenn diese Funktion wegen zu wenig Balance die Operationen nicht ausführen konnte? Was gibt er zurück?
