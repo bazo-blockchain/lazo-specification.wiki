@@ -147,3 +147,13 @@ Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 
 #### Durchdachte Features, jedoch verworfen.
 * Option(Some/None in Scilla), Optional(Java), Nullable(int? in C#): Ein contract ruft eine andere Funktion, welche ein return Typ hat. Was ist wenn diese Funktion aus irgeneinem Grund (e.g. zu wenig Balance) keine sinnvolle Return-Value zurückgeben kann? Was gibt er zurück? --> Aktuell simple halten (z.B. Exception)
+
+5 - MS3: Sprachdesign
+---------------------
+### 17.10.2018 - 10:15 - 11:15 
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+### Fragen
+* Integer Literal
+  * Limit?
+  * Also support hexadecimal or only decimal?
