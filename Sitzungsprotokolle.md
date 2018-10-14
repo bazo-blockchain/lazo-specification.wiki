@@ -9,6 +9,8 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
   * Also support hexadecimal or only decimal?
 * Character Type - is it required? Solidity doesn't support **char**.
 
+***
+
 4 - MS2: Genaue Analyse
 -------------------------
 ### 10.10.2018 - 10:15 - 11:15 
@@ -86,9 +88,6 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Pragmas statt Backward Compatibility
 * Besseres Error Handling -> Catching und Handling von Errors in Contracts ermöglichen
 * Contracts können nicht auf Events hören
-
-***
-
 
 ***
 
