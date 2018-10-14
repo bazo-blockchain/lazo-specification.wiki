@@ -9,7 +9,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
   * Also support hexadecimal or only decimal?
 * Character Type - is it required? Solidity doesn't support **char**.
 * The following escape characters are not supported. Is it alright?
-  * backspace, form feed, tab, vertical tab, \0, \u... (unicode code point)
+  * backspace, carriage return, form feed, tab, vertical tab, \u... (unicode code point)
 
 ***
 
