@@ -157,3 +157,4 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Integer Literal
   * Limit?
   * Also support hexadecimal or only decimal?
+* Character Type - is it required? Solidity doesn't support **char**.
