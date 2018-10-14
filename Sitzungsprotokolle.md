@@ -4,12 +4,7 @@
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 ### Fragen
-* Integer Literal
-  * Limit?
-  * Also support hexadecimal or only decimal?
-* Character Type - is it required? Solidity doesn't support **char**.
-* The following escape characters are not supported. Is it alright?
-  * backspace, carriage return, form feed, tab, vertical tab, \u... (unicode code point)
+* Float numbers ?
 
 ***
 
