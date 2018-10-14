@@ -1,76 +1,39 @@
-0 - Kickoff Meeting
--------------------
-### 03.09.2018 - 15:00 - 15:30 
+5 - MS3: Sprachdesign
+---------------------
+### 17.10.2018 - 10:15 - 11:15 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
-Bei dieser Sitzung ging es um das Projekt-Kickoff. Die Ausgangslage wurde durch Thomas spezifiziert, offene Fragen geklärt und der ungefähre Ablauf während der SA erklärt. Ein wöchentlicher Sitzungstermin wurde festgelegt.
+### Fragen
+* Integer Literal
+  * Limit?
+  * Also support hexadecimal or only decimal?
+* Character Type - is it required? Solidity doesn't support **char**.
 
-#### Entscheidungen / Weiteres Vorgehen:
-* Der genaue Projektumfang ist noch zu spezifizieren. Die Studierenden dürfen selbst auch einen Vorschlag für den Umfang machen. Der Dozent beurteilt dann, ob dies realistisch und umsetzbar ist und setzt dann in der nächsten Sitzung den Scope und hält diesen ebenfalls schriftlich fest.
-* Es findet ab dem 19.09.2018 wöchentlich eine Sitzung um 10:15 statt um den aktuellen Stand abzufragen, das weitere Vorgehen zu klären und offene Fragen zu beantworten
-* Die Studierenden verschaffen sich einen kurzen Überblick über die existierenden Programmiersprachen
-* Die Studierenden machen einen Vorschlag für den Projektumfang
+4 - MS2: Genaue Analyse
+-------------------------
+### 10.10.2018 - 10:15 - 11:15 
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, ~~Remo Pfister~~
 
-***
-
-1 - Besprechung Projektumfang, Nächste Schritte und Fragen
--------------------
-### 19.09.2018 - 10:15 - 11:00
-Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
-
-In dieser Sitzung ging es darum, den Umfang der Studienarbeit abzustecken und das weitere Vorgehen sowie offene Fragen zu klären.
-
-#### Umfang der Studienarbeit:
-Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wissensaufbau im Bereich Smart Contract Programmiersprachen sowie der Analyse dieser liegt. Ziel ist es eine eigene Smart Contract Programmiersprache zu spezifizieren. Dazu gehören folgende Elemente:
-* Spezifikation der Syntax (EBNF)
-* Spezifikation der Semantik (Checker Rules)
-* Spezifikation der Sprachcharakteristiken mit Begründung (funktional oder imperativ, statisch oder dynamisch typisiert usw.)
-* Weitere Sprachspezifikationen wie Typen, Features, Syntax Examples, Modifiers usw.
-* Error Handling
-
-#### Vorgehen allgemein:
-1. Um diese Studienarbeit umzusetzen, werden wir verschiedene existierende Smart Contract Programmiersprachen grob analysieren, kategorisieren und uns auf einige wenige (3-5 unterschiedliche Sprachen) einigen, welche wir dann genauer analysieren. Das dabei aufgebaute Wissen dient dann als Grundlage für die zu entwickelnde Spezifikation und die dafür getroffenen Entscheidungen.
-2. Da wir uns wöchentlich zu Sitzungen treffen, verlangt Thomas keine Zeiterfassung, der Fortschritt wird über die Sitzungen kontrolliert.
-3. Thomas wird uns noch ein Template für die Studienarbeit zukommen lassen, damit wir das Dokument in einer von ihm gewünschten Form aufbereiten können.
-4. Es soll schlussendlich auch ein Github Repo mit einem README.md entstehen, welches die Arbeit beschreibt und wiederspiegelt, auch wenn wahrscheinlich kein Code produziert wird.
-
-#### Ziele bis zur nächsten Sitzung:
-1. Setup der Projektmanagementumgebung (Github, erste Issues erfassen, Dokumente vorbereiten, Sitzungsprotokolle schreiben
-2. Verschiedene Programmiersprachen grob analysieren und kategorisieren, sodass wir uns bei der nächsten Sitzung auf die genauer zu analysierenden Sprachen einigen können.
-
-***
-
-2 - MS1: Projektplan & Grobanalyse
-----------------------------------
-### 25.09.2018 - 10:15 - 11:00 
-Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 
 #### Agenda
-* Projektplan (inkl. Risikoanalyse) kurz vorstellen
-* Resultat der Grobanalyse besprechen
-* Fragen abklären
-* Zeitmanagment
-* Nächste Schritte
-
-#### Fragen
-* [x] Bewertungskriterien
-* [x] Kleine Einführung in Bazo
-* [x] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
-* [x] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
-* [x] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
-  * Am Schluss erstellen. 
-  * In der Präsentation ein Slide machen mit "Lesson learned" (Was war gut und was nicht?)
-* [x] Wir benötigen noch die Anforderungen an die Sprache. Soll sie z.B. Turing Complete sein oder nicht?
-* [x] In den Anforderungen steht Implementation - Vielleicht müsste man das noch etwas genauer spezifizieren. Ansonsten ist es etwas missverständlich 
-* [x] Dokumente vor oder nach der Sitzung für den Feedback schicken?
-  * Nachher als PDF schicken
+* Abschluss Milestone 2
+* Anforderungsanalyse & Domainanalyse präsentieren
+* Contract Examples
+* Änderung von Milestones: MS3 Sprachcharakteristiken **und** Sprachspezifikation
+* Weiteres Vorgehen festlegen
 
 #### Entscheidungen und weiteres Vorgehen
-* Thomas wird die Anforderungen genauer spezifizieren und Bewertungskriterien zustellen.
-* Thomas Zugriff auf GitHub geben und andere Dokumente (Projektplan, Risikomangement, Vergleich der Sprachen) als PDF schicken.
-* Die Sprachen Solidity, Vyper und Scilla genauer analysieren wobei Solidity vermutlich als Grundlage dienen wird und anhand der Analyse der anderen Sprachen verbessert werden soll.
-* Am Ende der Analyse Beispiele für die neue Sprache erstellen.
-* Name für die Sprache?
+* For-each loop für Arrays und Maps (z.B. `foreach(int i: array)`)
+* Continuation vereinfachen --> keine Zusätzliche `continuation` keyword notwendig. Mit Checker überprüfen, dass es nach send Statement keine Assignment-Statements vorkommen. Mehrere Send-Statements nacheinander sind aber möglich.
+* Hashing(keccak256) und Signatur Funktionen sind gewünscht.
+* Unterschiedliche Int-Typen (int32, int64 etc.) sind nicht notwendig. Ein Integer-Typ (Int/BigInt) reicht.
+* Version: Keyword muss nicht "pragma" heissen, lieber "version".
+
+#### Durchdachte Features, jedoch verworfen.
+* Option(Some/None in Scilla), Optional(Java), Nullable(int? in C#): Ein contract ruft eine andere Funktion, welche ein return Typ hat. Was ist wenn diese Funktion aus irgeneinem Grund (e.g. zu wenig Balance) keine sinnvolle Return-Value zurückgeben kann? Was gibt er zurück? --> Aktuell simple halten (z.B. Exception)
+
+***
 
 3 - MS2: Genaue Analyse
 -------------------------
@@ -124,37 +87,80 @@ Bei dieser Sitzung ging es vorallem um ein Statusupdate zum laufenden Milestone 
 * Besseres Error Handling -> Catching und Handling von Errors in Contracts ermöglichen
 * Contracts können nicht auf Events hören
 
-4 - MS2: Genaue Analyse
--------------------------
-### 10.10.2018 - 10:15 - 11:15 
-Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, ~~Remo Pfister~~
+***
 
-Verifikation von Contracts ist möglich (Proof Contracts will terminate)
 
-#### Agenda
-* Abschluss Milestone 2
-* Anforderungsanalyse & Domainanalyse präsentieren
-* Contract Examples
-* Änderung von Milestones: MS3 Sprachcharakteristiken **und** Sprachspezifikation
-* Weiteres Vorgehen festlegen
+***
 
-#### Entscheidungen und weiteres Vorgehen
-* For-each loop für Arrays und Maps (z.B. `foreach(int i: array)`)
-* Continuation vereinfachen --> keine Zusätzliche `continuation` keyword notwendig. Mit Checker überprüfen, dass es nach send Statement keine Assignment-Statements vorkommen. Mehrere Send-Statements nacheinander sind aber möglich.
-* Hashing(keccak256) und Signatur Funktionen sind gewünscht.
-* Unterschiedliche Int-Typen (int32, int64 etc.) sind nicht notwendig. Ein Integer-Typ (Int/BigInt) reicht.
-* Version: Keyword muss nicht "pragma" heissen, lieber "version".
-
-#### Durchdachte Features, jedoch verworfen.
-* Option(Some/None in Scilla), Optional(Java), Nullable(int? in C#): Ein contract ruft eine andere Funktion, welche ein return Typ hat. Was ist wenn diese Funktion aus irgeneinem Grund (e.g. zu wenig Balance) keine sinnvolle Return-Value zurückgeben kann? Was gibt er zurück? --> Aktuell simple halten (z.B. Exception)
-
-5 - MS3: Sprachdesign
----------------------
-### 17.10.2018 - 10:15 - 11:15 
+2 - MS1: Projektplan & Grobanalyse
+----------------------------------
+### 25.09.2018 - 10:15 - 11:00 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
-### Fragen
-* Integer Literal
-  * Limit?
-  * Also support hexadecimal or only decimal?
-* Character Type - is it required? Solidity doesn't support **char**.
+#### Agenda
+* Projektplan (inkl. Risikoanalyse) kurz vorstellen
+* Resultat der Grobanalyse besprechen
+* Fragen abklären
+* Zeitmanagment
+* Nächste Schritte
+
+#### Fragen
+* [x] Bewertungskriterien
+* [x] Kleine Einführung in Bazo
+* [x] Die Studierenden müssen ihre Arbeitsaufwände erfassen. (Seite 4 - Abläufe und Regelungen)
+* [x] Die Beurteilungskriterien (Schema, Elemente) sind den Studierenden zu Beginn der Arbeit mitzuteilen.
+* [x] Persönliche Berichte: Jede Woche oder ganz am Schluss mit der Abgabe?
+  * Am Schluss erstellen. 
+  * In der Präsentation ein Slide machen mit "Lesson learned" (Was war gut und was nicht?)
+* [x] Wir benötigen noch die Anforderungen an die Sprache. Soll sie z.B. Turing Complete sein oder nicht?
+* [x] In den Anforderungen steht Implementation - Vielleicht müsste man das noch etwas genauer spezifizieren. Ansonsten ist es etwas missverständlich 
+* [x] Dokumente vor oder nach der Sitzung für den Feedback schicken?
+  * Nachher als PDF schicken
+
+#### Entscheidungen und weiteres Vorgehen
+* Thomas wird die Anforderungen genauer spezifizieren und Bewertungskriterien zustellen.
+* Thomas Zugriff auf GitHub geben und andere Dokumente (Projektplan, Risikomangement, Vergleich der Sprachen) als PDF schicken.
+* Die Sprachen Solidity, Vyper und Scilla genauer analysieren wobei Solidity vermutlich als Grundlage dienen wird und anhand der Analyse der anderen Sprachen verbessert werden soll.
+* Am Ende der Analyse Beispiele für die neue Sprache erstellen.
+* Name für die Sprache?
+
+***
+1 - Besprechung Projektumfang, Nächste Schritte und Fragen
+-------------------
+### 19.09.2018 - 10:15 - 11:00
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+In dieser Sitzung ging es darum, den Umfang der Studienarbeit abzustecken und das weitere Vorgehen sowie offene Fragen zu klären.
+
+#### Umfang der Studienarbeit:
+Die Teilnehmer einigten sich darauf, das der Fokus der Studienarbeit auf dem Wissensaufbau im Bereich Smart Contract Programmiersprachen sowie der Analyse dieser liegt. Ziel ist es eine eigene Smart Contract Programmiersprache zu spezifizieren. Dazu gehören folgende Elemente:
+* Spezifikation der Syntax (EBNF)
+* Spezifikation der Semantik (Checker Rules)
+* Spezifikation der Sprachcharakteristiken mit Begründung (funktional oder imperativ, statisch oder dynamisch typisiert usw.)
+* Weitere Sprachspezifikationen wie Typen, Features, Syntax Examples, Modifiers usw.
+* Error Handling
+
+#### Vorgehen allgemein:
+1. Um diese Studienarbeit umzusetzen, werden wir verschiedene existierende Smart Contract Programmiersprachen grob analysieren, kategorisieren und uns auf einige wenige (3-5 unterschiedliche Sprachen) einigen, welche wir dann genauer analysieren. Das dabei aufgebaute Wissen dient dann als Grundlage für die zu entwickelnde Spezifikation und die dafür getroffenen Entscheidungen.
+2. Da wir uns wöchentlich zu Sitzungen treffen, verlangt Thomas keine Zeiterfassung, der Fortschritt wird über die Sitzungen kontrolliert.
+3. Thomas wird uns noch ein Template für die Studienarbeit zukommen lassen, damit wir das Dokument in einer von ihm gewünschten Form aufbereiten können.
+4. Es soll schlussendlich auch ein Github Repo mit einem README.md entstehen, welches die Arbeit beschreibt und wiederspiegelt, auch wenn wahrscheinlich kein Code produziert wird.
+
+#### Ziele bis zur nächsten Sitzung:
+1. Setup der Projektmanagementumgebung (Github, erste Issues erfassen, Dokumente vorbereiten, Sitzungsprotokolle schreiben
+2. Verschiedene Programmiersprachen grob analysieren und kategorisieren, sodass wir uns bei der nächsten Sitzung auf die genauer zu analysierenden Sprachen einigen können.
+
+***
+
+0 - Kickoff Meeting
+-------------------
+### 03.09.2018 - 15:00 - 15:30 
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+Bei dieser Sitzung ging es um das Projekt-Kickoff. Die Ausgangslage wurde durch Thomas spezifiziert, offene Fragen geklärt und der ungefähre Ablauf während der SA erklärt. Ein wöchentlicher Sitzungstermin wurde festgelegt.
+
+#### Entscheidungen / Weiteres Vorgehen:
+* Der genaue Projektumfang ist noch zu spezifizieren. Die Studierenden dürfen selbst auch einen Vorschlag für den Umfang machen. Der Dozent beurteilt dann, ob dies realistisch und umsetzbar ist und setzt dann in der nächsten Sitzung den Scope und hält diesen ebenfalls schriftlich fest.
+* Es findet ab dem 19.09.2018 wöchentlich eine Sitzung um 10:15 statt um den aktuellen Stand abzufragen, das weitere Vorgehen zu klären und offene Fragen zu beantworten
+* Die Studierenden verschaffen sich einen kurzen Überblick über die existierenden Programmiersprachen
+* Die Studierenden machen einen Vorschlag für den Projektumfang
