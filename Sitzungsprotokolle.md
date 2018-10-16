@@ -3,8 +3,17 @@
 ### 17.10.2018 - 10:15 - 11:15 
 Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
+#### Agenda
+* Aktueller Stand der Sprachspezifikation
+* Fragen abklären bezüglich die Typen
+
 ### Fragen
-* Float numbers ?
+* Float numbers?
+* Metadata - How does the VM know about the type information when executing opcodes?
+* BA Documentation
+
+#### Entscheidungen und weiteres Vorgehen
+* TBD
 
 ***
 
