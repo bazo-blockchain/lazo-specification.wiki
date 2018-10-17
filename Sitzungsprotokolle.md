@@ -13,7 +13,16 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * BA Documentation
 
 #### Entscheidungen und weiteres Vorgehen
-* TBD
+* Float numbers will not be supported
+* Integer Literals have a max length of 256 bit
+* Integers can be expressed as dec or hex literals
+* Cycle checks are required in the VM, CPS is not required
+* Variables are internal (always) and functions are public by default but can be internal
+* Multiple Return Values should be supported (max. 3 return values)
+* Analyse Error Handling and find solution
+* Variables are default initialized
+* No Null
+* Compiler should not generate metadata, compiler checks if conditions are met
 
 ***
 
