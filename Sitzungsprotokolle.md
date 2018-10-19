@@ -1,3 +1,17 @@
+6 - MS3: Sprachdesign
+---------------------
+### 24.10.2018 - 10:15 - 11:15 
+Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+#### Agenda
+* Aktueller Stand der Sprachspezifikation
+* Fragen abklären bezüglich die Funktionen...
+
+### Fragen
+* Hashing - Is sha3 function enough? Do we need other hash functions also?
+
+***
+
 5 - MS3: Sprachdesign
 ---------------------
 ### 17.10.2018 - 10:15 - 11:15 
