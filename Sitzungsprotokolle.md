@@ -9,7 +9,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 ### Fragen
 * Hashing - Is sha3 function enough? Do we need other hash functions too?
-* Signature Verification - Does Bazo also use something like ecrecover?
+* Signature Verification - Does Bazo also use something like ecrecover of Solidity?
 
 ***
 
