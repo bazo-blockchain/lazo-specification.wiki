@@ -8,7 +8,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Fragen abklären bezüglich die Funktionen...
 
 ### Fragen
-* Hashing - Is sha3 function enough? Do we need other hash functions also?
+* Hashing - Is sha3 function enough? Do we need other hash functions too?
 
 ***
 
