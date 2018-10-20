@@ -14,7 +14,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Hashing - Is sha3 function enough? Do we need other hash functions too?
 * Signature Verification - Does Bazo also use something like ecrecover of Solidity? What params does it require?
 * Switch-case Statement: Do we need that? Solidity doesn't it support either.
-* `assert` - required?
+* `assert(bool condition)` - required?
 
 ***
 
