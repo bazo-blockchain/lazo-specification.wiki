@@ -5,12 +5,16 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
 * Aktueller Stand der Sprachspezifikation
-* Fragen abklären bezüglich die Funktionen...
+* Fragen abklären bezüglich 
+  * Global Variables
+  * Member Fields/Functions
+  * Functions
 
 ### Fragen
 * Hashing - Is sha3 function enough? Do we need other hash functions too?
-* Signature Verification - Does Bazo also use something like ecrecover of Solidity?
+* Signature Verification - Does Bazo also use something like ecrecover of Solidity? What params does it require?
 * Switch-case Statement: Do we need that? Solidity doesn't it support either.
+* `assert` - required?
 
 ***
 
