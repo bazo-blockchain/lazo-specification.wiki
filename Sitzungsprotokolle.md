@@ -15,6 +15,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Signature Verification - Does Bazo also use something like ecrecover of Solidity? What params does it require?
 * Switch-case Statement: Do we need that? Solidity doesn't it support either.
 * `assert(bool condition)` - required?
+* Map Iteration: Usually, there is no guarantee for deterministic iteration order. But in Blockchain, everything should be deterministic. So it should be handle specially to achieve consistent iteration (e.g. use array behind the scene to store keys)
 
 ***
 
