@@ -19,6 +19,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Account Abstraction requires changes in the Blockchain (new transaction) - We can write a small chapter about it. Könnte in der Sprache dann z.B. mit einer Annotation PaySelf umgesetzt werden, welche bezahlt, wenn die Pre-Conditions erfüllt sind.
 * Owner is reserved keyword and is always set in constructor
 * Unused variables lösen Compiler-Error aus (wie in Go)
+* Handle external call errors (send): Should it be possible?
 
 ***
 
