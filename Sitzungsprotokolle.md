@@ -24,7 +24,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 #### Entscheidungen und weiteres Vorgehen
 * Sha3 is enough
 * Signature Verification - use checkSig (generalized function) 
-* No Switch-Case
+* [x] No Switch-Case
 * [x] Assert is used but as a shortcut for if... throw
 * [x] Use LinkedHashMap or sth. like this to make map iterable
 * We will quickly explain Account Abstraction and propose a possible syntax for it but will not go into further detail
