@@ -17,6 +17,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * `assert(bool condition)` - required?
 * Map Iteration: Usually, there is no guarantee for deterministic iteration order. But in Blockchain, everything should be deterministic. So it should be handle specially to achieve consistent iteration (e.g. use array behind the scene to store keys)
 * Account Abstraction requires changes in the Blockchain (new transaction) - We can write a small chapter about it.
+* Owner is reserved keyword and is always set in constructor
 
 ***
 
