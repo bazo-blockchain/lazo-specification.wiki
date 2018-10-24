@@ -26,7 +26,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Signature Verification - use checkSig (generalized function) 
 * No Switch-Case
 * [x] Assert is used but as a shortcut for if... throw
-* Use LinkedHashMap or sth. like this to make map iterable
+* [x] Use LinkedHashMap or sth. like this to make map iterable
 * We will quickly explain Account Abstraction and propose a possible syntax for it but will not go into further detail
 * Reserve owner keyword
 * Unused variables lösen Compiler Error aus
