@@ -23,7 +23,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Entscheidungen und weiteres Vorgehen
 * Sha3 is enough
-* Signature Verification - use checkSig (generalized function)
+* Signature Verification - use checkSig (generalized function) 
 * No Switch-Case
 * Assert is used but as a shortcut for if... throw
 * Use LinkedHashMap or sth. like this to make map iterable
@@ -34,7 +34,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Pro File nur 1 contract keyword
 * Kein selfdestruct -> Kann via Preconditions gemacht werden
 * Builder verwenden für value und gas bei send()
-* msg und tx verwenden, tx hat noch gas
+* [x] msg und tx verwenden, tx hat noch gas
 * Lambdas werden vorerst nicht unterstützt
 * Keine mehrdimensionalen Arrays
 * Limite bei Range ist durch Int begrenzt
