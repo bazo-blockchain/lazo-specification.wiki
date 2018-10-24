@@ -38,6 +38,7 @@ Teilnehmer: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 * Lambdas werden vorerst nicht unterstützt
 * Keine mehrdimensionalen Arrays
 * Limite bei Range ist durch Int begrenzt
+* Keine Imports/Libraries
 
 ***
 
