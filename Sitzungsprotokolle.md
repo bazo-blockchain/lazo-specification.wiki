@@ -1,3 +1,14 @@
+7 - MS3: Language Design
+-------------------------
+### 31.10.2018 - 10:15 - 11:15 
+Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+#### Agenda
+- TODO
+
+#### Questions
+* Prohibit low level calls `someAddress.call.value(100)(bytes4(sha3("deposit()")))`. Instead use interface to call a method.
+
 6 - MS3: Sprachdesign
 ---------------------
 ### 24.10.2018 - 10:15 - 11:15 
