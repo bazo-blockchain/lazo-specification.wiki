@@ -7,7 +7,7 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 - TODO
 
 #### Questions
-* Prohibit low level calls `someAddress.call.value(100)(bytes4(sha3("deposit()")))`. Instead use interface to call a method.
+* Prohibit low level calls `someAddress.call.value(100)(bytes4(sha3("deposit()")))`. Instead use interface to call a method in a contract
 
 6 - MS3: Sprachdesign
 ---------------------
