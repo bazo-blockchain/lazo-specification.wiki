@@ -4,7 +4,9 @@
 Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
-- TODO
+- Units
+- Error Handling
+- Polymorphism
 
 #### Questions
 * Prohibit low level calls `someAddress.call.value(100)(bytes4(sha3("deposit()")))`. Instead use interface to call a method in a contract
