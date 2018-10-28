@@ -8,6 +8,13 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Questions
 * Prohibit low level calls `someAddress.call.value(100)(bytes4(sha3("deposit()")))`. Instead use interface to call a method in a contract
+* New syntax suggestion for ranged-loop
+```
+/ from 1 to 10 increment by 2
+for (x : 1 => 10 by 2) {
+    // x will be [1, 3, 5, 7, 9]
+}
+```
 
 6 - MS3: Sprachdesign
 ---------------------
