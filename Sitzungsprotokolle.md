@@ -6,7 +6,6 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 #### Agenda
 - Units
 - Fallback function
-  * default gas limit in Bazo?
 - Error Handling
 - Polymorphism
 
