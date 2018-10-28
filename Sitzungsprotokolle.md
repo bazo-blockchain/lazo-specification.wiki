@@ -5,10 +5,13 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
 - Units
+- Fallback function
+  * default gas limit in Bazo?
 - Error Handling
 - Polymorphism
 
 #### Questions
+* What's the default gas limit in Bazo? In Solidity, it is 2300.
 * Prohibit low level calls `someAddress.call.value(100)(bytes4(sha3("deposit()")))`. Instead use interface to call a method in a contract
 * New syntax suggestion for ranged-loop
 ```
