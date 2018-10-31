@@ -20,8 +20,17 @@ for (x : 1 => 10 by 2) {
 }
 ```
 
-#### Entscheidungen und weiteres Vorgehen
-- Coming soon
+#### Decisions and next steps
+- No semicolon `;`. Statements are separated by a new line
+- There is no fallback function.
+- There is no special language feature for sending references. It should be done by parameters.
+- `for`-loop: New syntax `1 to 10 by 2`
+- No global send(), gas(), coins() methods. Pass the gas and coins as struct.
+  * Contract: `contract.deposit().send(<<struct instance>>)`
+  * EOA: `eoa.transfer().send(<<struct instance>>)`
+- Exception:
+  * new keyword for type `exception`, which is similar to struct syntax
+  * TODO revert strategy
 
 6 - MS3: Sprachdesign
 ---------------------
