@@ -20,6 +20,9 @@ for (x : 1 => 10 by 2) {
 }
 ```
 
+#### Entscheidungen und weiteres Vorgehen
+[] - TODO
+
 6 - MS3: Sprachdesign
 ---------------------
 ### 24.10.2018 - 10:15 - 11:15 
