@@ -21,7 +21,7 @@ for (x : 1 => 10 by 2) {
 ```
 
 #### Entscheidungen und weiteres Vorgehen
-[] - TODO
+- Coming soon
 
 6 - MS3: Sprachdesign
 ---------------------
