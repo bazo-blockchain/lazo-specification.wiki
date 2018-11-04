@@ -1,3 +1,14 @@
+8 - MS4: EBNF Syntax & Verification
+------------------------------------
+### 07.11.2018 - 10:15 - 11:15 
+Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+#### Agenda
+- TBD
+
+#### Questions
+- Recommended indentation: 2 or 4 spaces?
+
 7 - MS3: Language Design
 -------------------------
 ### 31.10.2018 - 10:15 - 11:15 
