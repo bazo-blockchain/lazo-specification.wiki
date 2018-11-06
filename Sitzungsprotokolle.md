@@ -7,6 +7,9 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 - TBD
 
 #### Questions
+- Name: Lazo (derived from Lasso).
+  * L stands for Language
+  * azo: similar suffix like in Bazo
 - Recommended indentation: 2 or 4 spaces?
 
 7 - MS3: Language Design
