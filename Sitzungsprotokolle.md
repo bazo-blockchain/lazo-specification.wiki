@@ -4,13 +4,21 @@
 Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
-- TBD
+- AntLR Rules
+- Error Handling
 
 #### Questions
 - Name: Lazo (derived from Lasso).
   * L stands for Language
   * azo: similar suffix like in Bazo
 - Recommended indentation: 2 or 4 spaces?
+
+#### Decisions
+- Indentation: 4 spaces
+- No try catch. Always revert
+- Doc: Security issues --> security concerns
+- Try to use "Newline" as separater instead of semicolon.
+- If no time left, checker rules could be omitted.
 
 7 - MS3: Language Design
 -------------------------
