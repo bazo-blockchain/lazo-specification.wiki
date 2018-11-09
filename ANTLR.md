@@ -1,5 +1,6 @@
 Order of Precedence Proposal:
-`expression
+```
+expression
   : expression ('++' | '--'),
   | newExpression,
   | indexAccess,
@@ -44,4 +45,4 @@ typeCreation
   : structCreation,
   | arrayCreation,
   | mapCreation;
-`
+```
