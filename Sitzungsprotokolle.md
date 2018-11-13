@@ -1,3 +1,19 @@
+9 - MS4: AntLR Grammar
+------------------------------------
+### 14.11.2018 - 10:15 - 11:15 
+Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+#### Agenda
+- AntLR Grammar
+- Tests
+
+#### Questions
+- File extension: `.lazo`, `.lz`, `.la` ?
+- Suggestion for presentation content
+
+#### Decisions
+- Coming soon
+
 8 - MS4: EBNF Syntax & Verification
 ------------------------------------
 ### 07.11.2018 - 10:15 - 11:15 
