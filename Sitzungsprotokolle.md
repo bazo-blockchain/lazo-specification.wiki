@@ -12,7 +12,10 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 - Suggestion for presentation content
 
 #### Decisions
-- Coming soon
+- File extension: `.lazo`
+- Presentation language is English. 
+  - Content: Procedure and language features
+- EBNF (ISO/IEC 14977 standard) is not required. AntLR Grammar file is enough since it is similar to EBNF and verified with tests. If possible, generate EBNF from AntLR rules.
 
 8 - MS4: EBNF Syntax & Verification
 ------------------------------------
