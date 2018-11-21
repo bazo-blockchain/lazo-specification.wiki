@@ -1,5 +1,17 @@
-FRAGEN:
-In der Domainanalyse sagen wir das wir Code-Beispiele oft kopieren oder umschreiben. Müssen wir jedes Code Beispiel markieren/zitieren oder reicht das aus?
+10 - MS4: AntLR Grammar
+------------------------------------
+### 14.11.2018 - 10:15 - 11:15 
+Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+#### Agenda
+- AntLR Grammar & Tests
+- Payable address of Solidity v5.0
+- Presentation
+
+#### Questions
+- In der Domainanalyse sagen wir das wir Code-Beispiele oft kopieren oder umschreiben. Müssen wir jedes Code Beispiel markieren/zitieren oder reicht das aus?
+
+#### Decisions
 
 9 - MS4: AntLR Grammar
 ------------------------------------
