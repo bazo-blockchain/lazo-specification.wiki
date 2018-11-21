@@ -1,6 +1,6 @@
 10 - MS4: AntLR Grammar
 ------------------------------------
-### 14.11.2018 - 10:15 - 11:15 
+### 21.11.2018 - 14:00 - 15:00
 Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
