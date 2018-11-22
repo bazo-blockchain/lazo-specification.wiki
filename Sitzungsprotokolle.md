@@ -12,6 +12,8 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 - In der Domainanalyse sagen wir das wir Code-Beispiele oft kopieren oder umschreiben. Müssen wir jedes Code Beispiel markieren/zitieren oder reicht das aus?
 
 #### Decisions
+- Document the reasoning why pre and post conditions are above function heads
+- Account interface is not needed because Payable can be used instead of it
 
 9 - MS4: AntLR Grammar
 ------------------------------------
