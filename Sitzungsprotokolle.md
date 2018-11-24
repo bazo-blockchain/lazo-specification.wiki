@@ -25,6 +25,7 @@ Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 #### Decisions
 - Document the reasoning why pre and post conditions are above function heads
 - Account interface is not needed because Payable can be used instead of it
+- Lazo source files are encoded in ASCII, not in UTF-8
 
 9 - MS4: AntLR Grammar
 ------------------------------------
