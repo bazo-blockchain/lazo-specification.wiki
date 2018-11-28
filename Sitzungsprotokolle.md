@@ -4,10 +4,11 @@
 Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
 
 #### Agenda
-- coming soon
+- Parser Completed
+- EBNF can be created automatically from ANTLR grammar
 
 #### Questions
-- Change `function` keyword to `func`?
+- Publish current Lazo Specs online?
 
 10 - MS4: AntLR Grammar
 ------------------------------------
