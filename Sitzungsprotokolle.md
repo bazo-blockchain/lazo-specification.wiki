@@ -1,3 +1,12 @@
+12 - MS5: Documentation and Finalization
+----------------------------------------
+### 05.12.2018 - 10:15 - 11:00
+Participants: Thomas Bocek, Keerthikan Thurairatnam, Remo Pfister
+
+#### Agenda
+- Abstract
+- Poster
+
 11 - MS4: AntLR Grammar
 ------------------------------------
 ### 28.11.2018 - 10:15 - 11:00
