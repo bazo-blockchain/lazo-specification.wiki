@@ -31,7 +31,7 @@ We selected the languages according to the following criteria.
 * [Lolisa](https://arxiv.org/abs/1803.09885), https://arxiv.org/abs/1803.09885
 * [Serpent](https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm), https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm
 * [eWASM](https://github.com/ewasm), https://github.com/ewasm
-* Mutan (deprecated)
+* Mutan (deprecated, ref: https://forum.ethereum.org/discussion/922/mutan-faq)
 * LLL (supports core but hardly used)
 
 ### Eternity
