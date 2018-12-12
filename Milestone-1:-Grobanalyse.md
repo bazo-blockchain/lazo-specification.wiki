@@ -32,7 +32,7 @@ We selected the languages according to the following criteria.
 * [Serpent](https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm), https://www.cs.cmu.edu/~music/serpent/doc/serpent.htm
 * [eWASM](https://github.com/ewasm), https://github.com/ewasm
 * [Mutan](https://forum.ethereum.org/discussion/922/mutan-faq) (deprecated, https://forum.ethereum.org/discussion/922/mutan-faq)
-* LLL (supports core but hardly used)
+* [LLL](https://lll-docs.readthedocs.io/en/latest/lll_reference.html), https://lll-docs.readthedocs.io/en/latest/lll_reference.html (supports core but hardly used)
 
 ### Eternity
 
