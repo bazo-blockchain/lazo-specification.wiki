@@ -8,11 +8,11 @@ We selected the languages according to the following criteria.
 
 ### Bitcoin
 
-* [Ivy](https://github.com/ivy-lang/ivy-bitcoin) - 255 Stars / 24 Watchers / 24 Forks
+* [Ivy](https://github.com/ivy-lang/ivy-bitcoin), https://github.com/ivy-lang/ivy-bitcoin - 255 Stars / 24 Watchers / 24 Forks
   * https://docs.ivy-lang.org/bitcoin/
   * Discussion Channel for any question regards to Ivy: https://discordapp.com/channels/396801556147732490/396801738813997056
-* [Simplicity](https://blockstream.com/simplicity.pdf)
-* [Balzac](https://blockchain.unica.it/balzac/docs/)
+* [Simplicity](https://blockstream.com/simplicity.pdf), https://blockstream.com/simplicity.pdf
+* [Balzac](https://blockchain.unica.it/balzac/docs/), https://blockchain.unica.it/balzac/docs/
 
 ### Ethereum
 
